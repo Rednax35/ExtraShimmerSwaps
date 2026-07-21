@@ -1,0 +1,20 @@
+Items: {
+	SlimyTotem: {
+		Tooltip: Starts a Slime Rain
+		DisplayName: Slimy Totem
+	}
+
+	SandTotem: {
+		Tooltip: Starts a Sandstorm
+		DisplayName: Sandy Totem
+	}
+
+	RainTotem: {
+		Tooltip:
+			'''
+			Starts a Rainstorm
+			The rain will last 24 in-game hours
+			'''
+		DisplayName: Rain Totem
+	}
+}
