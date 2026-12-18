@@ -50,9 +50,6 @@ public class ShimmerSwaps : ModSystem
         theShimmering[ItemID.ClimbingClaws] = ItemID.ShoeSpikes;
         theShimmering[ItemID.ShoeSpikes] = ItemID.ClimbingClaws;
 
-        theShimmering[ItemID.Ichor] = ItemID.CursedFlame;
-        theShimmering[ItemID.CursedFlame] = ItemID.Ichor;
-
         theShimmering[ItemID.RainHat] = ItemID.RainCoat;
         theShimmering[ItemID.RainCoat] = ItemID.RainHat;
 
