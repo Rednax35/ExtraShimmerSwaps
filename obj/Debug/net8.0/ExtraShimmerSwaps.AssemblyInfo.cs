@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ExtraShimmerSwaps")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5f3ce7928c69b44cc7efee99a9c801b4b958696d")]
 [assembly: System.Reflection.AssemblyProductAttribute("ExtraShimmerSwaps")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ExtraShimmerSwaps")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -32,7 +32,6 @@ public class ShimmerSwaps : ModSystem
         theShimmering[ItemID.Stopwatch] = ItemID.DPSMeter;
         theShimmering[ItemID.DPSMeter] = ItemID.LifeformAnalyzer;
 
-        // Biome Mimic Drops (except Putrid Scent since that's handled by vanilla)
         theShimmering[ItemID.ClingerStaff] = ItemID.SoulDrain;
         theShimmering[ItemID.SoulDrain] = ItemID.ClingerStaff;
 
@@ -44,6 +43,12 @@ public class ShimmerSwaps : ModSystem
 
         theShimmering[ItemID.WormHook] = ItemID.TendonHook;
         theShimmering[ItemID.TendonHook] = ItemID.WormHook;
+
+        theShimmering[ItemID.PutridScent] = ItemID.FleshKnuckles;
+        theShimmering[ItemID.FleshKnuckles] = ItemID.PutridScent;
+
+        theShimmering[ItemID.ClimbingClaws] = ItemID.ShoeSpikes;
+        theShimmering[ItemID.ShoeSpikes] = ItemID.ClimbingClaws;
 
         theShimmering[ItemID.Ichor] = ItemID.CursedFlame;
         theShimmering[ItemID.CursedFlame] = ItemID.Ichor;
